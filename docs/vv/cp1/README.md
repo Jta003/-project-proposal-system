@@ -6,7 +6,7 @@
 |---|---|
 | [review-given.md](review-given.md) | ผลที่ทีมเราตรวจ SRS ของทีม T06 ในคาบครั้งที่ 3 |
 | [review-received.md](review-received.md) | ข้อบกพร่องที่ทีม T04 พบใน SRS ของทีมเรา และการแก้ทีละข้อ |
-| SRS ฉบับแก้ | [`docs/srs/SRS-T05.docx`](https://github.com/Jta003/-project-proposal-system/blob/master/docs/srs/SRS-T05.docx) และ [`docs/srs/SRS-T05.pdf`](https://github.com/Jta003/-project-proposal-system/blob/master/docs/srs/SRS-T05.pdf) ฉบับ 1.1 · tag `srs-v1.1` |
+| [SRS V1.1](https://github.com/Jta003/-project-proposal-system/blob/master/docs/srs/SRS-T05.pdf) | [`docs/srs/SRS-T05.docx`](https://github.com/Jta003/-project-proposal-system/blob/master/docs/srs/SRS-T05.docx) และ [`docs/srs/SRS-T05.pdf`](https://github.com/Jta003/-project-proposal-system/blob/master/docs/srs/SRS-T05.pdf) ฉบับ 1.1 · tag `srs-v1.1` |
 
 - issue ที่ทีมผู้ตรวจเปิดให้ (ลิงก์): [คลิ๊ก](https://github.com/PaNiNi005/Water-Meter-Reading-and-Invoicing/issues/1)
 - issue ที่ทีมเราเปิดให้ทีมที่เราตรวจ (ลิงก์): [คลิ๊ก](https://github.com/Jta003/-project-proposal-system/issues/1)
